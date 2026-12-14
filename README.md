@@ -1,4 +1,4 @@
-## Heyaa, what's up! (ﾉ◕ヮ◕)ﾉ
+## Heyaa, what's up (ﾉ◕ヮ◕)ﾉ
 
 <p align="center">
   <img src="wolf.gif" alt="Serigala pixel" width="300">
@@ -38,9 +38,8 @@ During college I was active in MATE EC, our English club, where I led the Progra
 
 <p align="center">
   <a href="mailto:vividtumanggor05@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/USERNAME_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://github.com/USERNAME_GITHUB"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://instagram.com/USERNAME_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://github.com/dreamV10"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.instagram.com/viiy_0510/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ---
@@ -48,9 +47,9 @@ During college I was active in MATE EC, our English club, where I led the Progra
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB&layout=compact&theme=vue-dark" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dreamV10&layout=compact&theme=vue-dark" alt="Most used languages">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=USERNAME_GITHUB&label=Profile%20views&style=flat" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=dreamV10&label=Profile%20views&style=flat" alt="Profile views">
 </p>
